@@ -2,28 +2,28 @@ const cases = [
   {
     "category": "Google Ads · Captación B2B",
     "name": "Realquim Industrias",
-    "result": "170 conversiones · S/ 18,40 por conversión",
-    "objective": "Mejorar la captación de prospectos y reducir el presupuesto diario a alrededor de S/ 20.",
-    "work": "Reorganicé las campañas de Google Ads y ajusté su configuración de forma continua para aprovechar el presupuesto disponible. También trabajé en mejoras del proceso comercial.",
+    "result": "170 formularios a S/ 18,40 por envío. Validé la calificación de los leads junto con el cliente.",
+    "objective": "Captar prospectos para proyectos que requieren asfalto. La cuenta invertía en reconocimiento y aún no medía los formularios como conversiones.",
+    "work": "Configuré el seguimiento de formularios, reorganicé las campañas de Google Ads y las optimicé con un presupuesto diario de alrededor de S/ 20.",
     "source": "Google Ads · Del 1 de agosto al 25 de noviembre de 2026",
     "file": "realquim",
     "metrics": [
       [
         "170",
-        "conversiones"
+        "formularios"
       ],
       [
         "S/ 18,40",
-        "por conversión"
+        "por formulario"
       ]
     ]
   },
   {
     "category": "Google Ads · Captación B2B",
     "name": "Udustria Perú",
-    "result": "S/ 57,21 por conversión · 108 conversiones",
-    "objective": "Mejorar la calidad de los prospectos que llegaban desde la web y ordenar las campañas en un rubro de alto valor por venta.",
-    "work": "Organicé las campañas de Google Ads según el presupuesto disponible, de S/ 50 a S/ 60 diarios.",
+    "result": "108 conversiones a S/ 57,21 por conversión, frente a un costo anterior reportado de más de S/ 120.",
+    "objective": "Captar oportunidades de grandes empresas que necesitan grupos electrógenos. La cuenta de Google Ads aún requería configurar la medición de conversiones.",
+    "work": "Configuré la medición y organicé las campañas con un presupuesto de S/ 50 a S/ 60 diarios.",
     "source": "Google Ads · Del 1 de agosto al 25 de noviembre de 2026",
     "file": "udustria",
     "metrics": [
@@ -40,7 +40,7 @@ const cases = [
   {
     "category": "Meta Ads · Captación y seguimiento comercial",
     "name": "Canapés Comfort · España",
-    "result": "Más de €100.000 en ventas reportadas · 762 leads a €1,30 en una campaña",
+    "result": "En octubre de 2026 se reportaron más de €100.000 en ventas totales. Más del 70 % de las ventas se atribuyó a pauta, según el seguimiento comercial. Una campaña registró 762 leads a €1,30 por lead.",
     "objective": "Aumentar las ventas y mejorar la calidad de los prospectos cuando las campañas directas a WhatsApp no eran una opción para el proyecto.",
     "work": "Implementé campañas con formularios de clientes potenciales y organicé la inversión en torno a un presupuesto de €50 a €60 diarios. También trabajé en el embudo de ventas, el proceso comercial y el seguimiento financiero.",
     "source": "Meta Ads · Del 1 al 31 de octubre de 2026. La captura muestra resultados de captación.",
@@ -48,7 +48,7 @@ const cases = [
     "metrics": [
       [
         "€100.000+",
-        "en ventas reportadas"
+        "en ventas totales reportadas"
       ],
       [
         "€1,30",
@@ -59,7 +59,7 @@ const cases = [
   {
     "category": "Meta Ads · Captación y seguimiento comercial",
     "name": "Palaz Import · Importación de maquinaria",
-    "result": "Más de US$ 40.000 en ventas reportadas · 922 conversaciones a S/ 1,89 en una campaña",
+    "result": "De agosto a octubre de 2026 se reportaron más de US$ 40.000 en ventas atribuidas a las campañas. Una campaña registró 922 conversaciones a S/ 1,89 por conversación.",
     "objective": "Mejorar las ventas y establecer un proceso para calificar a quienes consultaban por la importación de maquinaria.",
     "work": "Organicé las campañas de captación y coordiné con el equipo de sistemas la implementación de un CRM y un chatbot. También trabajé en el embudo de ventas, el seguimiento de prospectos y el control financiero.",
     "source": "Meta Ads · Del 1 de agosto al 31 de octubre de 2026. La captura muestra resultados de conversaciones.",
@@ -67,7 +67,7 @@ const cases = [
     "metrics": [
       [
         "US$ 40.000+",
-        "en ventas reportadas"
+        "en ventas atribuidas a pauta"
       ],
       [
         "S/ 1,89",
